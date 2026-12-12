@@ -4135,6 +4135,11 @@
       "localBlob": "aa13fff927cac5f483b604dcc5d4f1b72023916d",
       "byteIdentical": true
     },
+    "assets/prefabs/Deployable/PlayerIOEnts/Generators/Solar_Panels_Roof/solarpanel.large.deployed.glb": {
+      "upstreamBlob": "fc9ea7a9e5e02084fa3c481f84c5bc2c89b48ace",
+      "localBlob": "fc9ea7a9e5e02084fa3c481f84c5bc2c89b48ace",
+      "byteIdentical": true
+    },
     "assets/prefabs/Deployable/PlayerIOEnts/Lights/SirenLight/electric.sirenlight.deployed.glb": {
       "upstreamBlob": "e54756b726b422c9531dd7cd8e11df14c160906b",
       "localBlob": "e54756b726b422c9531dd7cd8e11df14c160906b",

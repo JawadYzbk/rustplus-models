@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "contentId": "89ab2524f5bf4f98",
+ "contentId": "4df88d244368c791",
  "packs": {
   "builder": {
    "title": "Building models",
    "description": "Building blocks, doors, deployables and boats for the Base Builder and Ship Builder.",
-   "files": 853,
-   "bytes": 57340540
+   "files": 854,
+   "bytes": 57397156
   },
   "monuments": {
    "title": "Monuments",
@@ -5430,6 +5430,11 @@
   "assets/prefabs/Deployable/PlayerIOEnts/ElectricHeater/electrical.heater.glb": {
    "sha256": "1272edef68d347b38e73f29d3ee712b8cdb82d65b8624ea4d37f09b2e1aebb35",
    "size": 79128,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/PlayerIOEnts/Generators/Solar_Panels_Roof/solarpanel.large.deployed.glb": {
+   "sha256": "5708a7cb3a9d3db8729d80cac6cf860fd0a41642bb243e4fbf4a92b0c17bfc89",
+   "size": 56616,
    "pack": "builder"
   },
   "assets/prefabs/Deployable/PlayerIOEnts/Lights/SirenLight/electric.sirenlight.deployed.glb": {

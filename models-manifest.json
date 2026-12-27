@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "contentId": "4df88d244368c791",
+ "contentId": "6a97395226da0887",
  "packs": {
   "builder": {
    "title": "Building models",
    "description": "Building blocks, doors, deployables and boats for the Base Builder and Ship Builder.",
-   "files": 854,
-   "bytes": 57397156
+   "files": 961,
+   "bytes": 67286224
   },
   "monuments": {
    "title": "Monuments",
@@ -5370,6 +5370,541 @@
   "assets/prefabs/Deployable/DLC Barrels/wicker_barrel.glb": {
    "sha256": "e9873e2680fb0c3b1b0519229dc965ad1e1d8b711d6041bbd2e709fb6ab3fd46",
    "size": 68380,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/autoturret.glb": {
+   "sha256": "43c26ae311cd7d38e4e45e15c7585a52714e0256a61d95e9b60c4409024a5bf8",
+   "size": 146840,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/boombox.glb": {
+   "sha256": "38d12d57547e805f78b4df261ab89c5c695f86f8314bae0f984bd6e80d76fdc4",
+   "size": 85996,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/cctv.camera.glb": {
+   "sha256": "99d502b9e2241331cf751d3707e8bd62fa5835aac88eeeedecf9fc67a39289c5",
+   "size": 125780,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/ceilinglight.glb": {
+   "sha256": "742492bad979bab4fd41251fcdeffc048c1e7fe010200587554029c0ea019197",
+   "size": 23364,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/connected.speaker.glb": {
+   "sha256": "079cc9aa19b9102f62bf3329422ca881694a2beecd4c5ad5fdc1d5c6ebc3c4d4",
+   "size": 17484,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/discoball.glb": {
+   "sha256": "1d318f8e52a2ed66b3e7c1caf923efab3783b5acbe30c92bc293a8c69df29088",
+   "size": 58420,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/discofloor.glb": {
+   "sha256": "cd79c894cf724c26ddaf68322d6f783fab9626319c4e0ccbdf534e44caace3c1",
+   "size": 9616,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/discofloor.largetiles.glb": {
+   "sha256": "3fbe7657042460342078f0c3643bf237bb69c7e36b1782f2bbf830b1c94fc877",
+   "size": 9204,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.andswitch.glb": {
+   "sha256": "0ee1568fee1c922d089396c18791523863bd724ba25ec1d60e02bb7fa0a6ef81",
+   "size": 166212,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.audioalarm.glb": {
+   "sha256": "00d5e89180c4334d624c465f64e2032f66a4fcdb8bf1d0245e205893c878dc48",
+   "size": 5628,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.battery.rechargable.large.glb": {
+   "sha256": "37a97a07ed3837ed7b13c735cfbc8f70f141018368e54b5339532a6f1aaf71e9",
+   "size": 106288,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.battery.rechargable.medium.glb": {
+   "sha256": "0547786251319c6e731fac7c8ad90bc5ce0f0d027828f0e61616eccf294a9d2b",
+   "size": 98092,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.battery.rechargable.small.glb": {
+   "sha256": "fbc836879e3dab2358462329cf2ad07140fe7e87d2345b530a27f2a3c4cb1fcc",
+   "size": 31812,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.blocker.glb": {
+   "sha256": "dc6c055e7b23ceba21ce9306f1886d0fe6088f8b674998100f9d82dbcdd58511",
+   "size": 19236,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.bulbstringlights.glb": {
+   "sha256": "b99756a28f8bd7d229fce4aa7d7faed31602fc5b1c691ed433e88a85c6ab3709",
+   "size": 8232,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.button.glb": {
+   "sha256": "670caac2a8bcba9c4a5d2a65920ead23ab1c59e68e6ad0d52b34ad141fc882af",
+   "size": 18920,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.cabletunnel.glb": {
+   "sha256": "1b76f2c54f19d65b76f36c856f554141a7d39ac8bc86406c8903b33768b5a16a",
+   "size": 3820,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.chandelier.glb": {
+   "sha256": "39772907951ae4171d3a1e92aaa8e432af2fa0299223ef387caed880ff90eb20",
+   "size": 105300,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.counter.glb": {
+   "sha256": "202a20adbc4e74a118335213c8a433643de99ecb0bf3ac53975cf147626dff2d",
+   "size": 8696,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.digitalclock.glb": {
+   "sha256": "df478f9ae13978321d0ab257368d2adfb42d0996c3fec3e1961729914309e696",
+   "size": 16592,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.doorcontroller.glb": {
+   "sha256": "53ddfd748bd67896727b7bdf37e9ba464449052f624fde1b5857143c40d10878",
+   "size": 123240,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.fairylights.glb": {
+   "sha256": "9dc4851f4b5e5180eb78c4d87a19f1d7f216afe8e44a21622ae9c5d4ca1c53b6",
+   "size": 8220,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.flasherlight.glb": {
+   "sha256": "9bc5954e49e7823b67000135a9c4fb6d1106deb56b5cef70373e562251301cc4",
+   "size": 7560,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.fluorescentlight.ceiling.glb": {
+   "sha256": "5a4a1665bfbd5ca263f77aaaf498fbed532c947e8b944f960bf08af784d1ecd6",
+   "size": 65792,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.fluorescentlight.glb": {
+   "sha256": "5aa93b9e664d02c1754258af5f9f303fd90d25259235bf5b3f13ae9198078eca",
+   "size": 86060,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.fuelgenerator.small.glb": {
+   "sha256": "f98858fffad291ddea4d251fd730f1c97281584b88453b7bc9f3e6452536f60d",
+   "size": 137144,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.furnace.glb": {
+   "sha256": "e0ca2c9ebc21d9ba79c256f2926aedd6fe77a4a3eb3444fc2bc08705ea527134",
+   "size": 135484,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.generator.small.glb": {
+   "sha256": "a2c73d0c9a106d1b5d533b173f6a7eb0ac80c7acaadf8ae405be6fb227275239",
+   "size": 60412,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.hbhfsensor.glb": {
+   "sha256": "9ad75e5b069dde164639865809869f70584e056b770972efc892eb6d8105ed74",
+   "size": 38556,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.heater.glb": {
+   "sha256": "f75c9e078c6164b1f0a432f0dcc384149cce09a6b005cf0e7ec0545079e245d0",
+   "size": 51572,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.igniter.glb": {
+   "sha256": "74b1f128c3d14f130255e940272f56efc581a140eac473b19f6c58e4348b996f",
+   "size": 69780,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.laserdetector.glb": {
+   "sha256": "953c6f6a3552e063fea7a94e86a6bc369b6303ece49397d6e1d859224ae1bc0e",
+   "size": 26412,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.orswitch.glb": {
+   "sha256": "2cc65c2ba54d79b2b9cf880fa770c5e7891467c41901ceded04b6cdd437401ca",
+   "size": 152176,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.pressurepad.glb": {
+   "sha256": "136a416d702358cd6323ebec8ad939c0604af3d23b8e2593fa4ef001c79c5fe6",
+   "size": 97744,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.random.switch.glb": {
+   "sha256": "42fffb76689dfae4ce6e8b9bf327d0d4440964383fa4c6ca2ad09561160da37f",
+   "size": 19196,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.rf.broadcaster.glb": {
+   "sha256": "5a00030abb539c06f251649b349fc0b1aab7703cd2283e5672ab15822dce67c6",
+   "size": 59124,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.rf.receiver.glb": {
+   "sha256": "69c47d24d5acad9a245851880e692cc2a121f27c98fccee4ff85b464a415fa63",
+   "size": 43568,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.seismicsensor.glb": {
+   "sha256": "162c15a91cd47c50c9eb0abec03ac87fecbca8c93c24eb5197944e2ac8654313",
+   "size": 97508,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.simplelight.glb": {
+   "sha256": "74ebbbccbf29baa2be59e3ac4da0b2b80db6465fb704fd4a2109899164fc265f",
+   "size": 99440,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.sirenlight.glb": {
+   "sha256": "5d63539059af3b8fe4df5ab56cb5ec23ead303d39dd4425cc2dee2983e137d5a",
+   "size": 19976,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.solarpanel.large.glb": {
+   "sha256": "e0f899425513b19064090afb870a4d4e006119a6415f96569a49d07b7e4c0d1b",
+   "size": 101236,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.splitter.glb": {
+   "sha256": "e17e1bab309ebc2db591540d98b0124f44c3951e28561392d6e653f89d7de161",
+   "size": 49860,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.spotlight.glb": {
+   "sha256": "54ff826f07c82906731b01fc8553386d751c3d31c8c2cdefd1669b7d2bc5a44d",
+   "size": 92124,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.spotlight.tripod.glb": {
+   "sha256": "b2a65b145c5e59a378a819705bf014a47effffcf83c828ccf53f6e0e6b2d1e23",
+   "size": 116148,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.sprinkler.glb": {
+   "sha256": "77913d97448d15bc0c23e9b986412a723212212cd972d508cd50de7d309b26cb",
+   "size": 70032,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.switch.glb": {
+   "sha256": "56751c92a8e9f5421d4c96f9f13be8a084fe2dadbc313ef5a211a36e31de8d3b",
+   "size": 152668,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.tablelight.glb": {
+   "sha256": "c03fb9fbeca7317caab1a5493368a0e2b0f9f9fd244bd4685f51787f43b790e2",
+   "size": 67656,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.teslacoil.glb": {
+   "sha256": "24a223198ac234b75b74858fe42aa9677791481a8eb4dd036a70ccbb371ea012",
+   "size": 26476,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.timer.glb": {
+   "sha256": "dcaea3dc917bb4f51e1c83de00604672dbdb036c1239bb4749f404e454ba2d94",
+   "size": 155204,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.wallcabinet.glb": {
+   "sha256": "2bebd42e835061363fd2c94b5f0d8115d988195cd8448af4d4c9279e5e150d5d",
+   "size": 113816,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electric.xorswitch.glb": {
+   "sha256": "8170ba6ad50cdf2021b29f20f8ea54666b68bebdcc4cbeb45adbefeb1b32ce67",
+   "size": 158120,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electrical.branch.glb": {
+   "sha256": "7272b95527bd639f6f330f016424998c1636afd9aed7e104e7310064627f7542",
+   "size": 19200,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electrical.combiner.glb": {
+   "sha256": "7c97dde6f9ee58429dd5662cd0360ee2c3e5e0ee85d591ed949c4236a9c81792",
+   "size": 19192,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/electrical.memorycell.glb": {
+   "sha256": "e02de5cded69d3c2c12cbd5763ac53a30d697115480ab165b869954a34263cdf",
+   "size": 19204,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/elevator.glb": {
+   "sha256": "7fabd745b7301c36f8d9bd920f0695a89c6b71a53bcda35b5812b9eaaf329950",
+   "size": 230084,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/fluid.combiner.glb": {
+   "sha256": "60e3f4e78a7d2fd98b6326975d3c3cdca921c9579457ac161934b3d3c77b9925",
+   "size": 26584,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/fluid.splitter.glb": {
+   "sha256": "8d69017be892984606418284bd22e15900472fd02246a6ca9b8dcdfea6237979",
+   "size": 27044,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/fluid.switch.glb": {
+   "sha256": "6a3eea4cd54f0a7e4365f8d6f44d576ac2352fd75adb516cfe0552435936e8e4",
+   "size": 101464,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/fogmachine.glb": {
+   "sha256": "4a607c0c5e23176ed800a18c8b8b67563d90c2cf24f64387b66e67b0cd6b1f30",
+   "size": 26976,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/fridge.glb": {
+   "sha256": "aaebe4366b67467622bae2c775affada85f0a9c8c6b80f447b627da948ed2caa",
+   "size": 97424,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/generator.biofuel.glb": {
+   "sha256": "bc6a03734c731716953531728eabb1793a98813ef963f1a25753d997c1cb28d1",
+   "size": 615636,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/generator.water.glb": {
+   "sha256": "f128282f868cd954c882d3c81a790d4fd7e68efd78f9cdc461d8fd862f63b8ac",
+   "size": 196808,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/hopper.glb": {
+   "sha256": "b9a731c6d5286a3191dd09211c006a9d67930878e38b2665493485e78a1d271b",
+   "size": 120400,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/industrial.conveyor.glb": {
+   "sha256": "dbf2fc584dc236e1d634e002e832d5ab96dbe96d51f0a61a0a000bb7cdda4801",
+   "size": 36264,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/industrial.crafter.glb": {
+   "sha256": "8e391deb7402434ca84eb5d717ea21fed3aee50dc829ffe203e564a51c80c5ea",
+   "size": 42716,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/industrial.electric.furnace.glb": {
+   "sha256": "e09262f61df3875c2ec019ba9a458bce3bf5e3c7be3c5c568096cbc916553533",
+   "size": 283052,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/industrial.wall.light.blue.glb": {
+   "sha256": "f33a2a5205e3b3abdb5089a58c3608704c77748f05047481c0c35d5fec984913",
+   "size": 182744,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/industrial.wall.light.glb": {
+   "sha256": "3ff00491e8ee4d43126b60b31e8ff212229add8f030a14e67fb2e688c763a6b2",
+   "size": 182820,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/industrial.wall.light.green.glb": {
+   "sha256": "4cb7bb9ca43d9261555955a571ad59b570b69d09d2fb7ef7aee3d24461a19902",
+   "size": 182724,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/industrial.wall.light.red.glb": {
+   "sha256": "a7dc2fe347d13487a42a08fd1dcbfbe408434a5373eff5357e079c9b2d0b6bf7",
+   "size": 182712,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/jukebox.glb": {
+   "sha256": "00d66225fb2ea0a3f06b9d7f3adce04824030696da98f6cd9be532661074768e",
+   "size": 379024,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/laserlight.glb": {
+   "sha256": "69e28a351d4d838a33847b868baa73989e5704e8de6f0f2f5c57eca6a8519227",
+   "size": 26604,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/lightup.xl.glb": {
+   "sha256": "53f0c5951785c8e0ff1a0201b521ae9de538bf4bea1879332e73b976caf71de8",
+   "size": 139972,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/lightupmirror.large.glb": {
+   "sha256": "1beca7f5ff0bf8a8e91b446fd9bca70ada4a5eac9f59e79ae162e29f52fbed10",
+   "size": 76716,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/microphonestand.glb": {
+   "sha256": "6e8a97147c8190a92192d38902e8a0dc28bafbe1aca7f17ffedfd9e8470c1b44",
+   "size": 38512,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/mini.fridge.glb": {
+   "sha256": "e834dca38abdff33c76df5b7210146c4bdae2f9bf8c4e38d82a1c1c82fa36d1a",
+   "size": 152204,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/modularcarlift.glb": {
+   "sha256": "37117b7c37522cdec6aaae637332c5b894d4c09f362014014c1e515d0dfeff2b",
+   "size": 100436,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/neonsigntr.glb": {
+   "sha256": "21c49833be280917cff1fc1645b69b5bce6e57fce75875237ca6abc42912c9bc",
+   "size": 82188,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/paintabletarget.reactive.glb": {
+   "sha256": "6ef798f532d82dda92e30e9395b17f07e37d0b19001581c2662527e51dd0a15b",
+   "size": 156304,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/powered.water.purifier.glb": {
+   "sha256": "9ccd0fd70c87578f1d21acef3f4950b317c09335b5106305d5b330e9a6fe454f",
+   "size": 116676,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/ptz.cctv.camera.glb": {
+   "sha256": "2a30cb5fc93a851826aae425cb3d18d2f8c6794b001a7d3a1488cdb8368f659b",
+   "size": 148412,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/samsite.glb": {
+   "sha256": "aa7a4c9142d2d6c93c5074970c1ceca1f4b864685863d6397f990092bc0b19c7",
+   "size": 261136,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/searchlight.glb": {
+   "sha256": "6879a17769119ab30923473ac6ff7396d54c2640f50e3b933378a0a1d2e73c1e",
+   "size": 89260,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/sign.neon.125x125.glb": {
+   "sha256": "05141277a971330bf0c253d904f875d24a3d6edc81106f85bdbc2cf8a4ad752b",
+   "size": 42532,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/sign.neon.125x215.animated.glb": {
+   "sha256": "025c74df75d80a0d94e00400767d2be9869e17ddc5dd4d15581e6f7478afced4",
+   "size": 50832,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/sign.neon.125x215.glb": {
+   "sha256": "3d7e0069d4a386d517030d3110c46e2c149fb0d711f9262a6c4902b9af6f6150",
+   "size": 42552,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/sign.neon.xl.animated.glb": {
+   "sha256": "1aa4ec75459585641e99fafaf90439bf866bd1096dc3e2ab247c1823d96e3cd5",
+   "size": 52276,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/sign.neon.xl.glb": {
+   "sha256": "e7a9b38f74bb6997e1ba92ff557a76bf32d7c30e7ea11f8597f2214537e56b07",
+   "size": 44020,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/smart.alarm.glb": {
+   "sha256": "8fb2e8f21b99a240f407c6759dd27c9d792ae9a5ba9d55086b9c1e33e6f5536c",
+   "size": 70104,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/smart.switch.glb": {
+   "sha256": "5c187877581537e4073b20b0d4119243d5059773a37e9af7bb2eabbf4842c432",
+   "size": 180164,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/snowmachine.glb": {
+   "sha256": "c62227be2be98fad050b3cbeb5fa2deaccb5c02a09d6791695c1ef3e675215d0",
+   "size": 30076,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/soundlight.glb": {
+   "sha256": "30fa851b3c804dce7580da20dd05ab4eb725f3c74d380d1fb18749f3b128f2a3",
+   "size": 21676,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/storage.monitor.glb": {
+   "sha256": "0c145c5ebeaa3ac23f0f138a86e5a345b4e6a949fa73e98b1011d3de4978fba1",
+   "size": 19972,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/storageadaptor.glb": {
+   "sha256": "f1da6df1b8302fcaffb085b2f6c36dba7e97a0edc3596529fa7f3189b30dc97b",
+   "size": 22752,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/strobelight.glb": {
+   "sha256": "b232bf12037983b4c03b812adf0853e9bd139eaf65fce3011e14504f823d468b",
+   "size": 37788,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/target.reactive.glb": {
+   "sha256": "3c87befa0ce31fc00d43e1c06e22cb5d9c901e45ca76c3fc7e85419ca9b8b4f0",
+   "size": 134436,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/telephone.glb": {
+   "sha256": "6266e45db6d5a800f3d778bf03d18c20a0d5fcd888ffe535dff24eacd108f37e",
+   "size": 58700,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/vending.machine.glb": {
+   "sha256": "f874ebce816a77eeedc84dc39284986a8234a4f4aead633d2c916248556c4bb8",
+   "size": 223692,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/water.barrel.glb": {
+   "sha256": "f5ded30195ada2ece0386af225cbdfbafd50478a9c5b5adc751b3826f3f9cec9",
+   "size": 82888,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/water.catcher.large.glb": {
+   "sha256": "499199209f2d83e969a0337086115db2177c379721dafc11cea4fe5cfd5b51a7",
+   "size": 210392,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/water.catcher.small.glb": {
+   "sha256": "9fc127b1c4ad6a8b1ebd4d31e234487831c071b64308aa14daace66daf40418f",
+   "size": 145988,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/water.purifier.glb": {
+   "sha256": "7573f0c0e3d30e6202c3fb3de69183d8dcb7fcaf484b1b509e47032515eb9fef",
+   "size": 134192,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/waterpump.glb": {
+   "sha256": "fd61e694c1e398fb3e23cb04afc6ba5af0fba2dcfb49089626d2cdab01365105",
+   "size": 159056,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/weaponrack.doublelight.glb": {
+   "sha256": "31b4872f2dd2f96a0f5d8555c281ec8f8ff28779587cd3872234d0a2e01261a0",
+   "size": 43796,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/weaponrack.light.glb": {
+   "sha256": "195dfce3abd93f79487e38239de99d46031af25bc11c9cfc7d012ddd1049b303",
+   "size": 29452,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/weaponrack.wide.glb": {
+   "sha256": "4031c795f023da1d5ccc72e2a9b437b586b88ef1fb8668579856af589ae25303",
+   "size": 115172,
+   "pack": "builder"
+  },
+  "assets/prefabs/Deployable/Electric/xmas.lightstring.advanced.glb": {
+   "sha256": "2e7db0c38de816686a0d625bc218fc695a2211dfd0ac955b71356df2c3d42508",
+   "size": 8232,
    "pack": "builder"
   },
   "assets/prefabs/Deployable/Furnace.Large/furnace.large.glb": {
